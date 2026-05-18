@@ -1,0 +1,1959 @@
+[
+  {
+    "question": "Markaziy bankning pul – kredit siyosati usullari qaysi javobda noto‘g‘ri keltirilgan?",
+    "options": [
+      "Banklarning faoliyatini litsenziyalash",
+      "Tijorat banklariga nisbatan o‘rnatilgan majburiy\t zaxira  siyosati",
+      "Tijorat banklarini qayta moliyalash siyosati",
+      "Ochiq bozordagi siyosati"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Banklarning  noa’nanaviy operatsiyalari qanday javobda to‘liq keltirilgan?",
+    "options": [
+      "Faktoring, kredit-ijara(lizing), kontokorrent (overdraft), forfeyting, trast",
+      "Faktoring, kredit, forfeyting, trast",
+      "Faktoring, kredit, kontokorrent (overdraft), forfeyting, trast",
+      "Faktoring, kredit-ijara(lizing), kontokorrent (overdraft), forfeyting"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklari bir emitent chiqargan qimmatli qog’ozlarni birinchi darajali kapitalining nechchi foizigacha sotib olishi mumkin?",
+    "options": [
+      "15%",
+      "25%",
+      "10%"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklari quyidagi qaysi operatsiyalarni bajarashi mumkin?",
+    "options": [
+      "Kafolat, konsalting, hayring",
+      "Depozitariy, kredit, ishlab chiqarish",
+      "Depozitlar, trast, sug`urta",
+      "Investitsiya, ssuda, savdo"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklari bir emitent chiqargan, ikkilamchi bozorga joylashtirilgan va birja listingiga kiritilgan qimmatli qog’ozlarni necha foizigacha sotib olishi mumkin?",
+    "options": [
+      "20%",
+      "25%",
+      "10%"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklari quyida berilgan qaysi faoliyat turlari bilan shug`ullanmaydi?",
+    "options": [
+      "Bank ustav kapitalida bir yoki undan ortiq foiz ulushga ega bo`lgan yuridik shaxsning ustav fondida ishtirok etadi",
+      "Fond va valyuta birjasi muassisi bo`ladi",
+      "Bank kartalari asosida naqd pulsiz hisob-kitoblar tizimlarida foydalaniladigan uskunanani sotish",
+      "Chek daftarlarini realizatsiya qilish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklari quyida berilgan qaysi faoliyat turlari bilan shug`ullanmaydi?",
+    "options": [
+      "Banknota emissiya qilish",
+      "Fond va valyuta birjasi muassisi bo`ladi",
+      "Bank kartalari asosida naqd pulsiz hisob-kitoblar tizimlarida foydalaniladigan uskunanani sotish",
+      "Chek daftarlarini realizatsiya qilish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklari quyida berilgan quyidagi qaysi faoliyat turlari bilan shug`ullanadi?",
+    "options": [
+      "Javoblarda berilgan faoliyat turlari bilan shug`ullanishiga ruxsat etilgan",
+      "Fond va valyuta birjasi muassisi bo`ladi",
+      "Bank kartalari asosida naqd pulsiz hisob-kitoblar tizimlarida foydalaniladigan uskunanani sotish",
+      "Chek daftarlarini realizatsiya qilish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Taftish komissiyasi faoliyati kimning mafaatlariga qaratilgan?",
+    "options": [
+      "Aksionerlar",
+      "Mijozlar",
+      "Bank kengashi",
+      "VIP mijozlar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Ma'lum bir bank mahsulotini yaratish maqsadida amalga oshirilgan harakatlar majmui nima deyiladi?",
+    "options": [
+      "Bank operatsiyasi",
+      "Bank faoliyati",
+      "Bank xizmati",
+      "Bank mahsuloti"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Imtiyozli aksiyador qanday masala yuzasidan umumiy yig‘ilishga ovoz berish huquqiga ega?",
+    "options": [
+      "Bank tugatilishi yoki qayta tashil etilishi",
+      "Imtiyozli aksiyador ovor berishda ishtirok etishi mumkin emas",
+      "Daromadlar noto‘g‘ri taqsimlanganda",
+      "Mulk bo‘linayotganda"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekiston Markaziy banki haqli emas?",
+    "options": [
+      "Moliyaviy yordam ko‘rsatish va tijorat bilan shug‘illanishga",
+      "Tijorat banklariga uzoq muddatli kredit berishga",
+      "Chet el hukumatga kredit berishga",
+      "Hukumat qimmatli qog`ozlarini ikkilamchi bozordan sotib olishga"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekiston Markaziy bankiga quyidagi qaysi oparatsiya taqiqlangan?",
+    "options": [
+      "Tijorat banklarining ustav kapitalida ishtirok etishga",
+      "Tijorat banklariga qisqa muddatli kredit berishga",
+      "“Davlat belgisi” DUKga moliyaviy yordam berishga",
+      "Hukumat qimmatli qog`ozlarini ikkilamchi bozordan sotib olishga"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekiston Markaziy banki uchun taqiqlangan faoliyat turini belgilang",
+    "options": [
+      "Davlat qimmatli qog`ozlarini birlamchi bozordan sotib olishga",
+      "Tijorat banklariga qisqa muddatli kredit berishga",
+      "“Garov reestri” DUKga moliyaviy yordam berishga",
+      "Valyuta birjasining ustav kapitalida ishtirok etishga"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekiston Markaziy bankiga quyidagi oparatsiyalardan qaysi biriga nisbatan cheklov mavjud?",
+    "options": [
+      "Davlat budjetining taqchilligini moliyalashtirish uchun kreditlar yoki moliyaviy yordam berishga",
+      "Tijorat banklariga qayta sotib olish sharti bilan qimmatli qog`ozlarni sotishga",
+      "“Respublika inkassatsiya xizmati” DUKga moliyaviy yordam berishga",
+      "Valyuta birjasining ustav kapitalida ishtirok etishga"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Berilgan operatsiyalardan qaysi biri uchun O‘zbekiston Markaziy bankiga nisbatan taqiq mavjud?",
+    "options": [
+      "O‘zbekiston Respublikasi Hukumatining majburiyatlari bo‘yicha kafolatlar berishga",
+      "Tijorat banklariga qayta sotib olish sharti bilan qimmatli qog`ozlarni sotishga",
+      "“O`zbekiston Respublikasi Markaziy banki Axborotlashtirish bosh markazi” DUKga moliyaviy yordam berishga",
+      "Valyuta birjasining ustav kapitalida ishtirok etishga"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Lombard krediti bu:",
+    "options": [
+      "Qimmatli qog’ozlarni garovga olish asosida kredit berish",
+      "Sertifikatli kreditlar berish",
+      "Buyumlarni qabul qilib kreditlash",
+      "Debetorlik qarzdorlik hujjatlarini garovga olib kreditlash"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Banklar qachondan boshlab yuridik shaxs maqomiga ega bo’ladi",
+    "options": [
+      "Markaziy bankda Banklarni ro‘yxatga olish respublika daftarida davlat ro‘yxatidan o‘tkazilgandan so‘ng",
+      "Mahalliy hokimiyat organlaridan ruxsatnoma olgandan so‘ng",
+      "Oliy Majlis qaroriga asosan",
+      "Dastlabki ruxsatnomani olgandan so‘ng"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Banklar qanday hollarda o‘z faoliyatini to‘xtatadi?",
+    "options": [
+      "aksiyadorlar yig‘ilishining qaroriga ko‘ra, Markaziy bank litsenziyani chaqirib olganda va bankrot deb e’lon qilingandan",
+      "Bank to‘lovga qodirsiz bo’lib qolganda, passivlar aktivlardan ko‘payib ketganda",
+      "Litsenziya berganda asos bo’lgan ma’lumotlarning noto’g’riligi aniqlanganda va monopoliyaga qarshi qoidalar buzilganda",
+      "Hisobot ma’lumotlari muntazam ravishda buzib ko’rsatilganda"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekistonda muammoli aktivlar(NPL)ga qaysilar kiradi?",
+    "options": [
+      "Qoniqarsiz, shubhali, umidsiz",
+      "Standart, substandart, qoniqarsiz, shubhali, umidsiz",
+      "Substandart, shubhali, umidsiz",
+      "Yuqori likvid aktivlar, likvid aktivlar, nolikvid aktivlar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekistonda aktivlar likvidliligiga ko‘ra qanday tasniflanadi?",
+    "options": [
+      "Yuqori likvid aktivlar, likvid aktivlar, nolikvid aktivlar",
+      "Qoniqarsiz, shubhali, umidsiz",
+      "Yaxshi, standart , substandart, shubhali, umidsiz",
+      "Standart, substandart, qoniqarsiz, shubhali, umidsiz"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "I darajali kapital regulyativ kapitalni qancha foizidan kam bo‘lmasligi lozim?",
+    "options": [
+      "75%",
+      "60%",
+      "30%",
+      "25%"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "X asrda dastlabki banklar Italiyaning qaysi shaharlarida paydo bo‘lgan?",
+    "options": [
+      "1.Milan;  2.Turin;  3.Genuya;  4.Venetsiya; 5.Sitsiliya; 6.Florensiya; 7.Rim; 8.Napoli;  9.Verona;  10.Boloniya",
+      "3;4;6",
+      "1;2;8;9",
+      "2;4;6;9"
+    ],
+    "correct_option_id": 1
+  },
+  {
+    "question": "Banklarning ibodatxona(cherkov)larda rivojlarnib ketishiga to`siq bo`lgan sabablar qaysi javobda noto`g`ri berilgan?",
+    "options": [
+      "Rohiblar o`z ishi qolib foyda olishga berilib ketishgan",
+      "Pul mablag‘lari ko‘payib borishi bilan ularni saqlaydigan maxsus inshootlarga talab paydo bo‘ldi",
+      "Foizga asoslangan kreditlarga bo‘lgan talab kuchaydi. Dinda esa, foiz harom hisoblanadi",
+      "Naqd pullarn emissiya qilish imkoniyatiga ega bo‘lgan maxsus muassasalarni tashkil etish zaruriyati paydo bo‘ldi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Bank passiv operatsiyalari  deganda nimani tushunasiz?",
+    "options": [
+      "Bank resurslarini jalb qilish bilan bog‘liq operatsiyalar",
+      "Matritsali va rejali shakldagi operatsiyalar",
+      "Banklar funksional yo‘nalishidagi o‘zaro aloqalari operatsiyalari",
+      "Bankdagi boshqarish darajalari ketma-ketligining va nazorat qilish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "100% rezerv qaysi kreditlar uchun ajratiladi?",
+    "options": [
+      "Umidsiz kreditlar",
+      "Shubhali kreditlar",
+      "Substandart kreditlar",
+      "Zarar keltiruvchi kreditlar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Bank  korporativ boshqarish tizimiga quyidagilar….....kiradi?",
+    "options": [
+      "Aksionerlar, kuzatuv kengashi, boshqaruv",
+      "Aksionerlar, kuzatuv kengashi, boshqaruv raisi",
+      "Kuzatuv kengashi, boshqaruv, taftish komissiyasi",
+      "Aksionerlar, kuzatuv kengashi, taftish komissiyasi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklari uchun majburiy rezervlar normasini kim o‘rnatadi?",
+    "options": [
+      "Markaziy bank",
+      "Omonatlani kafolatlash agentligi",
+      "Iqtisodiyot va moliya vazirligi",
+      "Ta’sischilar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "«O‘zbekiston Respublikasi Markaziy banki to‘g‘risida»gi qonunning yangi taxriri qachon qabul qilingan?",
+    "options": [
+      "2019 yil 11 noyabr",
+      "2019 yil 5 noyabr",
+      "2019 yil 16 noyabr",
+      "2019 yil 17 noyabr"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "«Bank» so‘zining ma’nosi?",
+    "options": [
+      "Pul ayriboshlanadigan stol",
+      "Pulli xalta",
+      "Pulli kassa",
+      "Qopdagi pul"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Aktivlar sifatiga ko‘ra qanday tasniflanadi?",
+    "options": [
+      "Standart, substandart, qoniqarsiz, shubhali, umidsiz",
+      "Substandart, shubhali, umidsiz",
+      "Standart, substandart, qoniqarsiz,",
+      "Yaxshi, yomon, standart , nostandart, umidsiz"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Bank kengashi a’zolari soni kamida necha kishidan iborat bo‘lishi kerak?",
+    "options": [
+      "Kamida 5 ta",
+      "Kamida 6 ta",
+      "Kamida 8 ta",
+      "Kamida 9 ta"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Banklarni litsenziyalash jarayoni necha bosqichdan iborat?",
+    "options": [
+      "Ikki bosqichdan",
+      "Uch bosqichdan",
+      "To‘rt bosqichdan",
+      "Besh bosqichdan"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Banklarni tugatish jarayonida ustuvor maqsad nimadan iborat?",
+    "options": [
+      "Bank omonatchilari va kreditorlari talablarini tezlik bilan qondirishdan iborat",
+      "Bankning zararlarini kamaytirish va daromadini oshirish",
+      "Bank mijozlarining pul mablag‘larini o‘z vaqtida va yo‘qotishlarsiz etkazib berish",
+      "Bankni adekvat moliyaviy ahvolga keltirish, uning faoliyati qonunchilikka mos kelishini ta’minlash yoki buning iloji bo‘lmasa, bankni qayta tashkil etish yohud tugatishga tayyorlash"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Banklarning filiallari qachondan boshlab o‘z faoliyatlarini boshlaydilar?",
+    "options": [
+      "Ro‘yxatga olingan vaqtdan boshlab",
+      "Ro‘yxatga olingan vaqtdan 1 oy muddatdan keyin",
+      "Ro‘yxatga olingan vaqtdan 6 oy muddat o‘tgandan keyin",
+      "Ro‘yxatga olingan vaqtdan 10 kun o‘tgach"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Bankni tugatish turlarini belgilang?",
+    "options": [
+      "Ixtiyoriy va majburiy",
+      "Markaziy bankni tugatishi",
+      "O‘z xoxishiga",
+      "Tashqi tasirga ko‘ra"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat bankini qayta tashkil etish shakllari qaysi javobda to`liq va to`g`ri keltirilgan?",
+    "options": [
+      "- modifikatsiya qilish",
+      "- qoʻshib yuborish",
+      "- modernizaysiya qilish",
+      "- raqamlashtirish"
+    ],
+    "correct_option_id": 10
+  },
+  {
+    "question": "Bank ustav fondi qanday manbalar hisobidan shakllantiriladi?",
+    "options": [
+      "Bank muassislari va aksionerlari tomonidan qo‘yilgan pul mablag‘lari",
+      "Kreditga va garovga olingan mablag‘lar",
+      "Aksionerlar tomonidan olinadigan  pul mablag‘lari va kreditlari",
+      "Aksionerlar to‘lagan pul mablag‘lari, byudjet mablag‘lari"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Qaysi davlatda valyuta kursini o‘rnatishda teskari kotirovkadan foydalaniladi?",
+    "options": [
+      "Angliya",
+      "O‘zbekiston",
+      "Yaponiya",
+      "AQSH"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Milliy valyutaning xorijiy valyutaga nisbatan qadri tushishi nima?",
+    "options": [
+      "Devalvatsiya",
+      "Revalvatsiya",
+      "Nullifikatsiya",
+      "Denominatsiya"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Xorijiy valyutaning milliy valyutaga nisbatan qadri ko`tarilishi nima?",
+    "options": [
+      "Devalvatsiya",
+      "Revalvatsiya",
+      "Nullifikatsiya",
+      "Denominatsiya"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Milliy valyutaning xorijiy valyutaga nisbatan qadri oshishi nima?",
+    "options": [
+      "Revalvatsiya",
+      "Nullifikatsiya",
+      "Denominatsiya",
+      "Devalvatsiya"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Xorijiy valyutaning milliy valyutaga nisbatan qadri tushishi nima?",
+    "options": [
+      "Revalvatsiya",
+      "Nullifikatsiya",
+      "Denominatsiya",
+      "Devalvatsiya"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekiston bank tizimi necha pog‘onali?",
+    "options": [
+      "2 pog‘onali",
+      "3 pog‘onali",
+      "1 pog‘onali",
+      "5 pog‘onali"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekiston Respublikasi Markaziy banki haqli emas?",
+    "options": [
+      "Tijorat bilan shug‘ullanishga",
+      "Tijorat banklariga qisqa muddatli kredit berishga",
+      "Chet el hukumatga kredit berishga",
+      "Birjada qimmatli qog‘ozlarni sotib olish va sotishga"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekiston Markaziy bankining yillik hisobotini taqdim etishning so‘nggi muddati qachon?",
+    "options": [
+      "15 may",
+      "1 may",
+      "15 mart",
+      "1 iyun"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekiston Respublikasi Markaziy banki Raisining vakolat muddati necha yil?",
+    "options": [
+      "5 yil",
+      "6 yil",
+      "7 yil",
+      "qonunda bu bo‘yicha cheklov mavjud emas"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekiston tijorat banklari qaysi faoliyat turi bilan shug‘ullanishga haqli emas?",
+    "options": [
+      "Banknotalar emissiyasi",
+      "Uzoq muddatli kredit olish",
+      "Qimmatli qog`ozlar emissiyasi",
+      "Birjada qimmatli qog‘ozlarni sotib olish va sotishga"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekison Respublikasi Markaziy banki boshqaruvi necha kishidan iborat?",
+    "options": [
+      "9 kishidan",
+      "11 kishidan",
+      "13 kishidan",
+      "8 kishidan"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat bankning oliy boshqaruv organi qaysi?",
+    "options": [
+      "Bank aksiyadorlarining umumiy yig‘ilishi",
+      "Bank boshqaruvi",
+      "O`zbekiston Respublikasi Markaziy banki",
+      "Xalqaro Bazel qo‘mitasi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekiston Respublikasining “Banklar va bank faoliyati to‘g‘risida”gi qonun qachon yangi tahrirda qabul qilingan?",
+    "options": [
+      "2019 yil 5 noyabr",
+      "2019 yil 11 noyabr",
+      "2019 yil 16 noyabr",
+      "2019 yil 17 noyabr"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "2026-yil 1 mart holatiga ko‘ra O‘zbekiston Respublikasi Markaziy bankining asosiy stavkasi necha foiz?",
+    "options": [
+      "14 foiz",
+      "11 foiz",
+      "15 foiz",
+      "16 foiz"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Talab qilib olinguncha depozit hisobraqamlarining egalari uchun afzalligi nimadan iborat?",
+    "options": [
+      "Yuqori likvidlilik",
+      "Passiv daromadlilik",
+      "Yuqori daromadlilik",
+      "Yuqori rentabellik"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekistonda 2025-yilning 1 yanvardan boshlab, tijorat banklari ustav kapitalining minimal miqdoriga nisbatan qanday talab o‘rnatiladi?",
+    "options": [
+      "500,0 mlrd.so‘m",
+      "100,0 mlrd.so‘m",
+      "200,0 mlrd.so‘m",
+      "350,0 mlrd.so‘m"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekistonda Mikromoliya bankni tashkil qilish uchun qancha miqdorda minimal ustav kapitalini shakllantirish talab etiladi?",
+    "options": [
+      "50,0 mlrd.so‘m",
+      "100,0 mlrd.so‘m",
+      "200,0 mlrd.so‘m",
+      "500,0 mlrd.so‘m"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklari mijozlarining xarakteriga ko‘ra necha turga bo‘linadi?",
+    "options": [
+      "3 turga",
+      "4 turga",
+      "5 turga",
+      "2 turga"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekiston Respublikasining Markaziy banki tijorat banklari faoliyatini necha xil usulda nazorat qiladi?",
+    "options": [
+      "2 xil usulda nazorat qiladi",
+      "3 xil usulda nazorat qiladi",
+      "4 xil usulda nazorat qiladi",
+      "1 xil usulda nazorat qiladi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Inspeksion nazorat qay tartibda o`tkaziladi?",
+    "options": [
+      "Markaziy bank tomonidan rejalashtirligan va rejadan tashqari tijorat bankiga borib nazorat qilish",
+      "Tijorat bankining ichki auditi tomonidan rejaga binoan masofaviy nazorat qilinadi",
+      "Taftish komissiyasi tomonidan rejalashtirligan va rejadan tashqari tijorat bankiga borib nazorat qilish",
+      "Markaziy bank tomonidan doimiy ravishda tijorat bankining hisobotlariga asosan masofaviy nazorat qilinadi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Distansion nazorat qay tartibda o`tkaziladi?",
+    "options": [
+      "Markaziy bank tomonidan tijorat bankining hisobotlariga asosan masofaviy nazorat qilinadi",
+      "Tijorat bankining ichki auditi tomonidan rejaga binoan masofaviy nazorat qilinadi",
+      "Taftish komissiyasi tomonidan rejalashtirligan va rejadan tashqari tijorat bankiga borib nazorat qilish",
+      "Markaziy bank tomonidan rejalashtirligan va rejadan tashqari tijorat bankiga borib nazorat qilish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Xalqaro valyuta fondi (XVF) tomonidan xalqaro rezerv valyuta (reserve currency) maqomi nechta valyutaga berilgan?",
+    "options": [
+      "5 ta",
+      "6 ta",
+      "4 ta",
+      "3 ta"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "XVF Xitoy yuani  nechanchi yili xalqaro rezerv valyuta sifatida tan oldi?",
+    "options": [
+      "2016 yil",
+      "2019 yil",
+      "2017 yil",
+      "2018 yil"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Banklararo vakillik munosabatlarining necha turi mavjud?",
+    "options": [
+      "2 turi",
+      "3 turi",
+      "1 turi",
+      "4 turi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Dastlabki jirobanklar qaysi davlatda tashkil etilgan?",
+    "options": [
+      "Italiya",
+      "Angliya",
+      "Fransiya",
+      "AQSh"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "2017 yilning 1 oktyabridan mikrokredit tashkilotlari uchun ustav kapitalining eng kam miqdoriga qo‘yiladigan talab qancha?",
+    "options": [
+      "2 mlrd.so‘m",
+      "5 mln. yevro",
+      "10 mln. AQSh dollari",
+      "100,0 mlrd AQSh dollari"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "2017 yilning 1 oktyabridan lombardlar uchun ustav kapitalining eng kam miqdoriga qo‘yiladigan talab qancha?",
+    "options": [
+      "500 mln. so‘m",
+      "2 mlrd.so‘m",
+      "1 mlrd.so‘m",
+      "10 mln AQSh dollari"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Ipotekani qayta moliyalashtirish tashkiloti uchun ustav kapitalining eng kam miqdoriga qo‘yiladigan talab qancha?",
+    "options": [
+      "25 mlrd. so‘m",
+      "2 mlrd.so‘m",
+      "10 mln. AQSh dollari",
+      "500 mln. so‘m"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Lombardlar jismoniy shaxslarni ko`pi bilan qancha muddatgacha kreditlashi mumkin?",
+    "options": [
+      "1 yildan oshmagan muddatda",
+      "6 oydan oshmagan muddatda",
+      "1 oydan oshmagan muddatda",
+      "3 oydan oshmagan muddatda"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Lombard tashkitolari tijorat banklaridan qancha summagacha kredit olishi mumkin?",
+    "options": [
+      "Lombardlar ustav kapitalining 50% oshmagan miqdorda",
+      "Tijorat banki ustav kapitalining 50% oshmagan miqdorda",
+      "Lombardlar ustav kapitalining 25% oshmagan miqdorda",
+      "Tijorat banki ustav kapitalining 10% oshmagan miqdorda"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Qarz oluvchiga tadbirkorlik faoliyatini amalga oshirish uchun 300 milliondan oshmaydigan summada beriladigan kredit qaysi?",
+    "options": [
+      "Mikrokredit",
+      "Mikroqarz",
+      "Mikrolizing",
+      "Revolver krediti"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Mikrokredit tashkilotlari tomonidan jismoniy shaxs bo‘lgan qarz oluvchiga 100 milliondan miqdoridan oshmaydigan summada beriladigan qarz qaysi?",
+    "options": [
+      "Mikroqarz",
+      "Mikrokredit",
+      "Mikrolizing",
+      "Pul o’tkazmalari"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Qaysi kreditlarga maqsadlilik tamoyili talab etilmaydi?",
+    "options": [
+      "Mikroqarz",
+      "Iste`mol krediti",
+      "Ipoteka krediti",
+      "Kontokorrent krediti"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Banklar faoliyatidagi risklarning kuchayib ketishi natijasida ularning aktivlari sifatining pasayishi va moliyaviy holatining yomonlashishi bu?",
+    "options": [
+      "Bank inqirozi",
+      "Bank operasiyalari",
+      "Bank faoliyati",
+      "Pul o’tkazmalari"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekiston Respublikasida Bank kengashi a'zolari kamida nechta kishidan iborat bo‘lishi lozim?",
+    "options": [
+      "5 kishidan iborat bo‘lishi lozim",
+      "Aksiyadorlar soniga bog`liq, ya’ni 500 tagacha-7 kishi, 501-1000 tagacha bo`lsa-9 kishi, 1001 kishidan ortiq bo`lsa 11 kishidan iborat bo`lishi lozim",
+      "7 kishidan iborat bo‘lishi lozim",
+      "Aksiyadorlar soniga bog`liq, ya’ni 500 tagacha-9 kishi, 501-1000 tagacha bo`lsa-11 kishi, 1001 kishidan ortiq bo`lsa- 13 kishidan iborat bo`lishi lozim"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklari qaysi faoliyat turlari bilan shug‘ullanish qat'iyan man etiladi?",
+    "options": [
+      "Ishlab chiqarish, savdo, sug’urta",
+      "Kredit berish, ishlab chiqarish,savdo",
+      "savdo, sug’urta,depozit qabul qilish",
+      "Pul o’tkazmalari, savdo, sug’urta"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekiston Respublikasining “Banklardagi omonatlarni himoya qilish kafolatlari toʻgʻrisida”gi Qonuniga binoan, tijorat banklari mijozlari omonatlarining qancha miqdori kafolatlanadi?",
+    "options": [
+      "200 mln. so`mgacha",
+      "100 mln. so`mgacha",
+      "har qaysi mijoz omonatining 50 foizi kafolatlanadi",
+      "jismoniy shaxslarning banklardagi omonatlari 100% kafolatlanadi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Fuqarolarning banklardagi Omonatlarini kafolatlash agentligining pul mablag‘lari qayerda saqlanadi?",
+    "options": [
+      "O‘zbekiston Respublikasi Markaziy bankida",
+      "O‘zbekiston banklari assotsiatsiyasida",
+      "O‘zbekiston Respublikasi Moliya vazirligida",
+      "O‘zbekiston Respublikasi aksiyadorlik tijorat Xalq banki"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Kredit siyosatini qayta ko‘rib chiqish muddati qancha?",
+    "options": [
+      "kamida bir yilda bir marta",
+      "har oyda bir marta",
+      "har chorakda bir marta",
+      "Bunday talab mavjud emas, aksiyadorlar umumiy yig‘ilishi Qaroriga asosan xohlagan paytda"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Foiz marjasi nima?",
+    "options": [
+      "Foizli daromadlar bilan foizli xarajatlar o‘rtasidagi farq",
+      "Foizsiz daromadlar va foizsiz xarajatlar o‘rtasidagi farq",
+      "Daromad va xarajatlar o‘rtasidagi farq",
+      "Resurslar va kreditlar o‘rtasidagi farq"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Bank aktiviga tegishli bo‘lgan ko‘rsatkichni aniqlang?",
+    "options": [
+      "Hukumat qimmat qog`ozlariga qilingan investitsiyalar",
+      "Ustav kapital",
+      "Subordinar qarz mablag`lari",
+      "Nokumulyativ imtiyozli aksiyalar sotishdan tushgan tushumlar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Bank passiviga tegishli bo‘lmagan ko‘rsatkichni aniqlang?",
+    "options": [
+      "Berilgan kreditlar",
+      "Depozitlar",
+      "Subordinar qarz mablag`lari",
+      "Nokumulyativ imtiyozli aksiyalar sotishdan tushgan tushumlar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Markaziy bank tomonidan banklarga ta’minotsiz kreditlar qancha muddatga ajratiladi?",
+    "options": [
+      "3 oy muddatgacha qaytarish muddatini uzaytirish huquqisiz",
+      "7 kungacha",
+      "1 oy muddatgacha qaytarish muddatini uzaytirish huquqisiz",
+      "Bank likvidlilik holatini tiklab olgunga qadar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Nullifikatsiya nima?",
+    "options": [
+      "Milliy valyutaning muomalasini to’xtatish",
+      "Yangi pulni ma’lum nisbatda eski pulga almashtirish",
+      "Milliy valyutaning oltin asosi",
+      "Milliy valyutani xorijiy valyutaga nisbatan qadrsizlantirish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Ta’lim krediti nima maqsadga beriladi?",
+    "options": [
+      "Oliy ta’lim muassasalarini to’lov kontrakt asosida ta’lim olayotgan talabalarning ta’lim olishlari uchun",
+      "Oliy ta’lim muassasalarini to’lov kontrakt asosida ta’lim olayotgan sirtqi yo`nalish talabalarning ta’lim olishlari uchun",
+      "Ishlab chiqarish uchun",
+      "Tijorat uchun"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Chet el kapitali ishtirokidagi bank – bu?",
+    "options": [
+      "Chet ellik investorlarning ishtiroki ustav kapitali umumiy summasining kamida 15 foizini tashkil etadigan bank",
+      "Chet ellik investorlarning ishtiroki ustav kapitali umumiy summasining kamida 30 foizini tashkil etadigan bank",
+      "Ustav kapitalida jismoniy shaxslarning ulushi kamida 50 foizni tashkil etadigan bank",
+      "Chet ellik investorlarning ishtiroki ustav kapitali umumiy summasining kamida 70 foizini tashkil etadigan bank"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Markaziy bankning ochiq bozordagi operatsiyalari limitini kim belgilaydi?",
+    "options": [
+      "Markaziy bank boshqaruvi",
+      "Markaziy bank raisi",
+      "Oliy Majlis Senati",
+      "“Markaziy bank to‘g‘risida”gi qonunda belgilangan"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Dunyoda birinchi bo‘lib, banknotani emissiya qilgan Markaziy bank qayerda faoliyatini boshlagan?",
+    "options": [
+      "Angliya",
+      "Italiya",
+      "Frantsiya",
+      "Germaniya"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Dunyoda mustaqilligi eng yuqori Markaziy banklar berilgan qatorni belgilang",
+    "options": [
+      "AQSH federal zaxira tizimi, Yevropa markaziy banki",
+      "AQSH federal zaxira tizimi, Kanada markaziy banki",
+      "Yevropa markaziy banki, Angliya markaziy banki",
+      "AQSH federal zaxira tizimi, Angliya markaziy banki"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Angliyaning Markaziy banki nechanchi yilda tashkil etilgan?",
+    "options": [
+      "1694 yilda",
+      "1695 yilda",
+      "1696 yilda",
+      "1697 yilda"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "GMT indeksi bo‘yicha Markaziy bankning siyosiy mustaqilligi nechta mezon bilan o‘lchanadi?",
+    "options": [
+      "8 ta",
+      "7 ta",
+      "15 ta",
+      "5 ta"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "GMT indeksi bo‘yicha Markaziy bankning iqtisodiy mustaqilligi nechta mezon bilan o‘lchanadi?",
+    "options": [
+      "7 ta",
+      "8 ta",
+      "15 ta",
+      "5 ta"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat bankining operatsiyasi deganda?",
+    "options": [
+      "Ma'lum bir bank mahsulotini yaratish maqsadida amalga oshirilgan harakatlar tushuniladi",
+      "Bankning kapitalini shakllantirish va resurslar jalb qilish operatsiyalariga aytiladi",
+      "Foyda olish va o‘zining likvidliligini ta'minlash maqsadida resurslarini joylashtirish operatsiyasiga aytiladi",
+      "Milliy valyutani xorijiy valyutaga nisbatan qadrsizlantirish operatsiyasiga aytiladi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklarining aktiv operatsiyasi bu?",
+    "options": [
+      "Foyda olish va o‘zining likvidliligini ta'minlash maqsadida resurslarini joylashtirish operatsiyasiga aytiladi",
+      "Yangi pulni ma’lum nisbatda eski pulga almashtirish operatsiyasiga aytiladi",
+      "Ma'lum bir bank mahsulotini yaratish maqsadida amalga oshirilgan harakatlar tushuniladi",
+      "Bankning kapitalini shakllantirish va resurslar jalb qilish operatsiyalariga aytiladi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklarining passiv operatsiyasi bu?",
+    "options": [
+      "Bankning kapitalini shakllantirish va resurslar jalb qilish operatsiyalariga aytiladi",
+      "Foyda olish va o‘zining likvidliligini ta'minlash maqsadida resurslarini joylashtirish operatsiyasiga aytiladi",
+      "Milliy valyutani xorijiy valyutaga nisbatan qadrsizlantirish operatsiyasiga aytiladi",
+      "Ma'lum bir bank mahsulotini yaratish maqsadida amalga oshirilgan harakatlar tushuniladi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Bankning kapitalini shakllantirish va resurslar jalb qilish operatsiyalari bu- …?",
+    "options": [
+      "Passiv operatsiya",
+      "Aktiv operatsiya",
+      "Aktiv-passiv operatsiya",
+      "Noan’anaviy operatsiya"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklarida eng yuqori likvidli aktivlar qaysi?",
+    "options": [
+      "Kassali aktivlar",
+      "Asosiy vositalar",
+      "Oltin va kumush",
+      "Trattalar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklarining depozit operatsiyalari bu?",
+    "options": [
+      "Banklarning depozit hisobraqamlariga yuridik va jismoniy shaxslarning pul mablag‘larini jalb qilish",
+      "Ma'lum bir bank mahsulotini yaratish maqsadida amalga oshirilgan harakatlar tushuniladi",
+      "Foyda olish va o‘zining likvidliligini ta'minlash maqsadida resurslarini joylashtirish operatsiyasiga aytiladi",
+      "Milliy valyutani xorijiy valyutaga nisbatan qadrsizlantirish operatsiyasiga aytiladi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Talab qilib olinadigan depozitlar turli mamlakatlarda turlicha nomlanadi AQShda qanday nomlanadi?",
+    "options": [
+      "Transaksion depozit",
+      "Joriy depozit",
+      "Jiro depozitlar",
+      "Depoziti do vostrebovaniya"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Bank tizimi bu?",
+    "options": [
+      "Mamlakat bank tizimida faoliyat yuritayotgan banklarning yig‘indisidir",
+      "Mamlakatdagi banklar va nobank kredit tashkilotlarining yig‘indisidir",
+      "Milliy valyutaning oltin asosi yig‘indisidir",
+      "Milliy valyutani xorijiy valyuta yig‘indisidir"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Kredit tizimi bu?",
+    "options": [
+      "Mamlakatdagi banklar va nobank kredit tashkilotlarining yig‘indisidir",
+      "Milliy valyutaning oltin asosi yig‘indisidir",
+      "Milliy valyutani xorijiy valyuta yig‘indisidir",
+      "Mamlakat bank tizimida faoliyat yuritayotgan banklarning yig‘indisidir"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Emitent bu ?",
+    "options": [
+      "Qimmatli qog‘ozlarni chiqargan tashkilot hisoblanadi",
+      "Daromad olish maqsadida investorlar tomonidan kiritilgan pul mablag‘lari hisoblanadi",
+      "Rejalashtirilgan variantga nisbatan daromad ola olmaslik yoki zarar ko‘rish ehtimoli",
+      "Mamlakat iqtisodiy risklari xajmini belgilovchi ko‘rsatkich"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Kafillik bu?",
+    "options": [
+      "Yuridik shaxslar tomonidan berilib, yuridik shaxslar bajarilmay qolgan mijoz majburiyatlarni bajarishni o‘z zimmasiga oladi",
+      "Sug‘urta tashkilotlari va banklar tomonidan berilgan bajarilmay qolgan mijoz majburiyatlarni bajarishni o‘z zimmasiga olishini ifodalaydi",
+      "Ko‘chmas va ko‘char mulklarni kredit ta’minoti sifatida qo‘yilishi",
+      "Xalqaro hisob-kitoblarda ishlatiladigan u yoki bu mamlakat milliy pul birligida ifodalangan to‘lov hujjatlari va pul majburiyatlaridir"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Kafolat bu?",
+    "options": [
+      "Sug‘urta tashkilotlari va banklar tomonidan berilgan bajarilmay qolgan mijoz majburiyatlarni bajarishni o‘z zimmasiga olishini ifodalaydi",
+      "Yuridik shaxslar tomonidan berilib, yuridik shaxslar bajarilmay qolgan mijoz majburiyatlarni bajarishni o‘z zimmasiga oladi",
+      "Ko‘chmas va ko‘char mulklarni kredit ta’minoti sifatida qo‘yilishi",
+      "Xalqaro hisob-kitoblarda ishlatiladigan u yoki bu mamlakat milliy pul birligida ifodalangan to‘lov hujjatlari va pul majburiyatlaridir"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Bank siri to’g’risidagi qonun qachon qabul qilingan?",
+    "options": [
+      "2003 yil 30 avgust",
+      "2000 yil 26 avgust",
+      "1998 yil 10 oktyabr",
+      "2005 yil  18 may"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagilardan qaysi biri tijorat banklarining asosiy funktsiyalariga kiradi?",
+    "options": [
+      "Vaqtincha bo’sh turgan mablag’larni yig’ish, yuridik va jismoniy shaxslarni kreditlash, hisob-kitob va to’lovlarni amalga oshirish, moliya-valyuta bozorida faoliyat ko’rsatish, maslahat xizmatlarini ko’rsatish",
+      "Pul emissiyasini amalga oshirish, oltin-valyuta zahiralarini saqlash,muomalaga kredit pullarni chiqarish",
+      "Korxona, tashkilot va aholini kreditlash, hukumat uchun hisob-kitob va kredit operatsiyalarini bajarish",
+      "Vaqtincha bo’sh turgan mablag’larni yig’ish, , yuridik va jismoniy shaxslarni kreditlash, transformatsiya qilish, banknotalar emissiya qilish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Depozit qabul qilish huquqiga ega bo’lmagan kredit tashkilotini ko’rsating?",
+    "options": [
+      "Mikrokredit tashkilotlari",
+      "Kredit uyushmalari",
+      "Jamg`arma banklar",
+      "Tijorat banklari"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Pul-kredit siyosatining asosiy instrumentlari nechta?",
+    "options": [
+      "5 ta",
+      "4 ta",
+      "7 ta",
+      "2 ta"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O’zbekiston Respublikasida Markaziy bankning minimal ustav kapitali qancha qilib belgilangan?",
+    "options": [
+      "bir trillion so‘m",
+      "100,0 mlrd.so‘m",
+      "5 mln. yevro",
+      "10 mln. AQSh dollari"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Jahon bankini kim boshqaradi?",
+    "options": [
+      "Boshqaruv kengashi",
+      "Moliya vaziri",
+      "A’zo davlatlar",
+      "Direktorlar kengashi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O’zbekiston XVFga qachon a’zo bo’ldi?",
+    "options": [
+      "1992 yil",
+      "1993 yil",
+      "1994 yil",
+      "1995 yil"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "EKYuning yevro deb nomlanishi qaysi davlat tashabbusi bilan o’zgartirildi?",
+    "options": [
+      "Germaniya",
+      "Angliya",
+      "Italiya",
+      "Fransiya"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Jahon tiklanish va taraqqiyot banki nechanchi yil tashkil topgan?",
+    "options": [
+      "1944 yil",
+      "1946 yil",
+      "1948 yil",
+      "1954 yil"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Bank faoliyatining subyektlari bo’lib kimlar hisoblanadi?",
+    "options": [
+      "jami banklar",
+      "davlat banklari",
+      "markaziy banklar",
+      "tijorat va xususiy banklar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Bank faoliyatini boshqarishdan maqsad nima?",
+    "options": [
+      "xavfsizlik, barqarorlik va raqobatbardoshlikni qo’llab-quvvatlash",
+      "xo’jalikni moliya tizimining zaifligidan himoya qilish",
+      "milliy valuta kursini qo’llab-quvvatlash",
+      "bank mijozlarini banklar monopolizmidan himoyalash"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Bank uchun zarur bo’lgan zaxiralar qaysi mablag’lar hisobidan shakllantiriladi?",
+    "options": [
+      "foyda",
+      "qarz mablag’lari",
+      "aksiyalarni chiqarish hisobidan",
+      "jalb qilingan mablag’lar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Bu kurs ikki xorijiy valyutaning o’zaro kotirovkasi natijasi bo’lib, ulardan hech biri kursni o’rnatuvchi bitim ishtirokchilarining milliy valyutasi hisoblanmaydi?",
+    "options": [
+      "kross-kurs",
+      "spot-kurs",
+      "suzuvchi valyuta kursi",
+      "qat’iy belgilangan valyuta kursi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Mikrolizing miqdori qancha?",
+    "options": [
+      "600 milliondan oshmaydigan summa",
+      "300 milliondan oshmaydigan summa",
+      "200 milliondan oshmaydigan summa",
+      "50 milliondan oshmaydigan summa"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Kross-kurs deganda?",
+    "options": [
+      "ikki valyuta o’rtasidagi uchinchi valyutaga nisbatan aniqlanadigan kurslar nisbati tushuniladi",
+      "milliy valyuta kursini davlat tomonidan rasman tushirilishi tushuniladi",
+      "milliy valyuta kursini davlat tomonidan rasman pasaytirilishi tushuniladi",
+      "milliy valyuta kursini davlat tomonidan rasman ko’paytirilishi tushuniladi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "SWIFT nima?",
+    "options": [
+      "Xalqaro banklararo moliyaviy telekommunikatsiyalar tizimi",
+      "To’lov va umumlashgan tijorat va moliyaviy xizmatlar",
+      "Jahon valyuta bozori",
+      "Xalqaro banklararo to`lov tizimi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O’zbekiston tijorat banklari milliy valyutada nechta “Nostro” vakillik hisobraqamiga ega?",
+    "options": [
+      "bitta",
+      "ikkita",
+      "uchta",
+      "to’rtta"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Pul mablag’lari korxonaning qanday aktivi hisoblanadi?",
+    "options": [
+      "joriy aktivi",
+      "uzoq muddatli aktivi",
+      "sof aktivi",
+      "o’rta muddatli aktivi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Bank tomonidan mijozning asosiy talab qilib olinguncha depozit hisobraqamiga mablag’larni kirim qilish nima asosida amalga oshiriladi?",
+    "options": [
+      "memorial order",
+      "inkasso",
+      "akkrediitiv",
+      "to’lov talabnomasi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O’zbekiston to’lov amaliyotida eng yuqori salmoqni egallaydigan naqd pulsiz hisob-kitob shaklini ko’rsating?",
+    "options": [
+      "to’lov topshiriqnomasi",
+      "inkasso topshiriqnomasi",
+      "akkrediitiv",
+      "to’lov talabnomasi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Sotib olingan asosiy vositalar balansda qaysi qiymat bo’yicha aks ettiriladi?",
+    "options": [
+      "boshlang’ich",
+      "balans",
+      "qayta baholash qiymatida",
+      "qoldiq"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Bank ro’yxatga olingunga qadar vaqtinchalik jamg’arish hisobvarag’i qayerda ochiladi?",
+    "options": [
+      "O’zbekiston Respublikasi Markaziy banki va boshqa banklarda",
+      "O’zbekiston Respublikasi davlat banklarida",
+      "O’zbekiston Respublikasi tijorat banklarida",
+      "Markaziy bankda"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Valyuta zaxiralarini diversifikatsiyalash nima?",
+    "options": [
+      "Bir vaqtning o’zida bir nechta valyutada zaxiralar tashkil qilish",
+      "Bankning valyuta zaxiralarini qimmatli qog’ozlarga joylashtirish",
+      "Valyuta zaxiralarini turli tarmoqlarga kredit sifatida joylashtirish",
+      "Banklarning “Nostro” vakillik hisobarqamlaridagi qoldiqni minimal darajada saqlash"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Markaziy bank faoliyatining asosiy maqsadi nima?",
+    "options": [
+      "Narxlarning,bank tizimining,to‘lov tizimlari ishlashining barqarorligini ta’minlash",
+      "Pul-kredit siyosatini yuritish",
+      "Milliy valyutaning qadrini oshirish",
+      "Tijorat banklar  faoliyatini taxlil qilish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Markaziy bank faoliyatining asosiy maqsadi no`to`g`ri berilgan javobni toping.",
+    "options": [
+      "Pul-kredit siyosatini ishlab chiqish va yuritish",
+      "Narxlarning barqarorligini ta’minlash",
+      "Bank tizimining barqarorligini ta’minlash",
+      "To‘lov tizimlari ishlashining barqarorligini ta’minlash"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Quyidagilardan qaysi biri banklarni tugatishga asos bo‘ladi?",
+    "options": [
+      "Bank operatsiyalarini amalga oshirish litsenziyasining Markaziy bank tomonidan chaqirib olinishi",
+      "Bankning valyuta operatsiyalarini amalga oshirishga ruxsati yo‘qligi",
+      "Banklarning eksport-import qiluvchi mijozlarining yo‘qligi",
+      "Bankning strategik mijozlari moliyaviy barqarorligining tushib ketishi yoki ularning bankrotga uchrashi va riskning mavjudligi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Foiz marjasi nima?",
+    "options": [
+      "Bankning aktiv va passiv operatsiyalari bo’yicha o’rtacha foiz stavkalari o’rtasidagi farq",
+      "Bankning aktivi bo’yicha  foiz stavkalari",
+      "Bankning passivi bo’yicha  foiz stavkalari",
+      "Bankning strategik mijozlari moliyaviy barqarorligining tushib ketishi yoki ularning bankrotga uchrashi va riskning mavjudligi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Markaziy bankning valyuta siyosatini qo’llashdan asosiy maqsad?",
+    "options": [
+      "Valyuta intervensiyasi, hukumatning tashqi qarziga xizmat ko‘rsatish, rasmiy oltin-valyuta zaxiralarini boshqarish",
+      "Tijorat banklarining kredit ekspansiyasini jilovlash, mamlakat bank tizimining likvidliligiga ta’sir ko‘rsatish, bank bankrot bo‘lganda uning majburiyatlari bo‘yicha hisoblashish.",
+      "Bankning strategik mijozlari moliyaviy barqarorligining tushib ketishi yoki ularning bankrotga uchrashi va riskning mavjudligi",
+      "Tijorat banklarini ularning balansidagi trattalarni qayta hisobga olish yo‘li bilan kreditlash,tijorat banklarini ularning balansidagi qimmatli qog‘ozlarni garovga olish yo‘li bilan kreditlash,tijorat banklarini to‘g‘ridan – to‘g‘ri kreditlash."
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Markaziy bankning majburiy zaxira siyosatini amalga oshirishdan ko‘zlangan maqsadlar qaysi?",
+    "options": [
+      "Tijorat banklarining kredit ekspansiyasini jilovlash, mamlakat bank tizimining likvidliligiga ta’sir ko‘rsatish, bank bankrot bo‘lganda uning majburiyatlari bo‘yicha hisoblashish.",
+      "Bankning strategik mijozlari moliyaviy barqarorligining tushib ketishi yoki ularning bankrotga uchrashi va riskning mavjudligi",
+      "Tijorat banklarini ularning balansidagi trattalarni qayta hisobga olish yo‘li bilan kreditlash,tijorat banklarini ularning balansidagi qimmatli qog‘ozlarni garovga olish yo‘li bilan kreditlash,tijorat banklarini to‘g‘ridan – to‘g‘ri kreditlash.",
+      "Valyuta intervensiyasi,hukumatning tashqi qarziga xizmat ko‘rsatish,rasmiy oltin-valyuta zaxiralarini boshqarish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklari qachondan boshlab yuridik shaxs maqomiga ega bo‘ladilar?",
+    "options": [
+      "Markaziy bankda ro‘yxatga olingan paytdan boshlab",
+      "Bankning ustav kapitali to‘liq shakllantirilgan kundan boshlab",
+      "Muassislar aksiyadorlik jamiyati shaklidagi bankni tashkil etish uchun ta’sis shartnomasini imzolagan vaqtdan boshlab",
+      "Muassislar tomonidan ta’sis shartnomasi imzolanganidan so‘ng bir oy vaqt o‘tgandan keyin"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Bankning nomoliyaviy aktivlari to‘g‘ri ko‘rsatilgan javobni aniqlang?",
+    "options": [
+      "Bino va inshootlar, orgtexnika, transport vositalari.",
+      "San’at asarlari, valyuta boyliklari, dasturiy ta’minot",
+      "Texnika, qimmatli qog‘ozlar, pul mablag‘lari.",
+      "Bino va inshootlar, pul mablag‘lari, san’at asarlari."
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklariga bank operatsiyalarini o‘tkazish bo‘yicha litsenziya qaysi muassasa tomonidan beriladi?",
+    "options": [
+      "O‘zbekiston Respublikasi Markaziy banki",
+      "O‘zbekiston Davlat soliq qo‘mitasi",
+      "O‘zbekiston Respublikasi Vazirlar mahkamasi",
+      "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekiston Respublikasi banklar Assotsiatsiya (uyushma)si qachon tashkil etilgan?",
+    "options": [
+      "1995 yilda",
+      "1994 yilda",
+      "1991 yilda",
+      "1996 yilda"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Qanday qimmatli qog‘ozlar bo‘yicha daromad foydaga bog‘liq?",
+    "options": [
+      "Oddiy aksiya",
+      "Imtiyozli aksiya",
+      "Davlat obligatsiyalari",
+      "Veksel venchur"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Standart kredit toifasi uchun necha % zaxira yaratiladi",
+    "options": [
+      "1%",
+      "10%",
+      "25%"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banki uchun taqiqlangan faoliyat turlari bu:",
+    "options": [
+      "Bevosita ishlab chiqarish, savdo va sug‘urta faoliyati bilan",
+      "Bevosita ishlab chiqarish bilan, moliyaviy yordam berish, kafolat berish",
+      "Tijorat banki uchun taqiqlangan faoliyat turi mavjud emas",
+      "Tijorat, qimmatli qog‘ozlar emissiyasi, savdo va sug‘urta faoliyati bilan"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Markaziy bank uchun ta’qiqlangan faoliyat turlari.",
+    "options": [
+      "Moliyaviy yordam ko‘rsatish, tijorat faoliyati bilan shug‘ullanishga",
+      "Davlatning oltin va valyuta zaxirasini saqlashga",
+      "Tijorat banklariga kredit berishga",
+      "Hukumat rezervlarini saqlash asrash"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O’zbekiston Respublikasi Markaziy banki quyidagilardan qaysi organga hisobdor?",
+    "options": [
+      "Oliy Majlisning Senatiga",
+      "Iqtisodiyot va moliya vazirligiga",
+      "HIsob palatasiga",
+      "Vazirlar Maxkamasiga"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Markaziy bankdagi pul  kredit siyosatining asosiy vositalariga qaysilar kiradi?",
+    "options": [
+      "Tijorat banklarini qayta moliyalash, ochiq bozor siyosati, majburiy zaxiralar",
+      "Faqat Markaziy bank operastiyalari",
+      "Majburiy zaxiralar me’yorlari va kredit siyosati",
+      "Valyuta siyosati, kredit siyosati va ochiq bozordagi operastiyalar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Parij valyuta tizimida qaysi standartga asos solindi?",
+    "options": [
+      "Oltin  tanga",
+      "Oltin  quyma",
+      "Oltin  deviz",
+      "Xech qanday"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "SDR qanday ma’noni anglatadi?",
+    "options": [
+      "Maxsus qarzdorlik huquqi",
+      "Maxsus aktivlar miqdori huquqi",
+      "Maxsus to‘lovlar huquqi miqdori",
+      "Maxsus to‘lovlar miqdori huquqi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "“Diversifikatsiya” so’zining ma’nosi",
+    "options": [
+      "har xil, turli tumanlashtirish",
+      "bir xillashtirish, qo‘shish",
+      "guruhlash",
+      "resurslarni yig’ish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "«Trapezitlar» so‘zining ma’nosi?",
+    "options": [
+      "stol ortidagi odam",
+      "stul ustidagi odam",
+      "stol oldidagi odam",
+      "savdogar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Bank balansida bank passivlari qaysi xususiyatiga ko‘ra joylashtiriladi?",
+    "options": [
+      "Muddatiga ko’ra",
+      "Likvidliligiga ko’ra",
+      "Riskliligiga ko’ra",
+      "Daromad keltirishiga ko’ra"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Iste’mol krediti obyekti nima hisoblanadi?",
+    "options": [
+      "jismoniy shaxslarning ehtiyojiga mo’ljallangan tovarlar va xizmatlar",
+      "norezidentlar tomonidan ishlab chiqilgan iste’mol tovar va xizmatlar",
+      "norezidentlar tomonidan ishlab chiqilgan noiste’mol tovar va xizmatlar",
+      "rezidentlar tomonidan ishlab chiqilgan noiste’mol tovar va xizmatlar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Iste’mol krediti subyektlari kimlar hisoblanadi?",
+    "options": [
+      "jismoniy shaxslar",
+      "qo`shma korxonalar",
+      "davlat",
+      "Jismoniy va yuridik shaxslar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Norezident bank –bu …",
+    "options": [
+      "Xorijiy davlat hududida ro‘yxatga olingan bank",
+      "O’z hududida filial ochgan bank",
+      "O’z hudidida ro‘yxatga olingan  bank",
+      "Filiali mavjud bo’lmagan bank"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Kimlar kafolat berish huquqiga ega?",
+    "options": [
+      "davlat, banklar va sug‘urta tashkilotlari",
+      "banklar va yuridik shaxslar",
+      "yuridik va jismoniy shaxslar",
+      "davlat va jismoniy shaxslar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Ipoteka banklari-bu",
+    "options": [
+      "ipoteka krediti berish, ipoteka qimmatli qog‘ozlarini qayta sotish va ushbu faoliyat bilan bog‘liq xizmatlar ko‘rsatuvchi ixtisoslashgan bank.",
+      "global moliyaviy bozordagi yirik kompaniyalar va hukumatlar uchun kapital jalb qilishni tashkillashtiradigan, shuningdek, aksiyalar va obligatsiyalar, hosilaviy moliyaviy vositalar, valyutalar va tovarlar savdosida etakchi vositachi sifatida faoliyat yurituvchi banklar.",
+      "aholining vaqtincha bo‘sh pul mablag‘larini omonatlarga jalb qilish, shuningdek aholini kreditlashga ixtisoslashgan banklar",
+      "Pul mablag‘larini bank depozitlariga jalb qiluvchi, hamda jalb qilingan depozitlar hisobiga kreditlar bo‘yicha hisob-kitob operatsiyalarini amalga oshiruvchi bank."
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Markaziy bankning iqtisodiy mustaqilligi – bu",
+    "options": [
+      "Markaziy bankning o‘z ixtiyoridagi mablag‘lar va instrumentlardan foydalanishda hukumatdan va davlat boshqaruv organlaridan mustaqilligidir",
+      "Markaziy bankning o‘z ixtiyoridagi mablag‘lardan foydalanishda hukumatdan va davlat boshqaruv organlaridan mustaqilligidir",
+      "Markaziy bank rahbariyatini tayinlash jarayonini hukumatdan mustaqilligidir",
+      "Markaziy bankning monetar siyosatni amalga oshira olishidir"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "YeMBning vakolatlarini qonunchilik asosida o‘zgartirish uchun qaysi shartnoma qayta ko‘rib chiqilishi lozim?",
+    "options": [
+      "Maastrixt shartnomasi",
+      "Glass-Stigal qonuni",
+      "Shengen shartnomasi",
+      "Yevro ittifoq shartnomasi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Hozirgi davrda dunyo bo‘yicha siyosiy mustaqillik darajasi eng yuqori bo‘lgan Markaziy bank – bu …",
+    "options": [
+      "Yevropa markaziy banki",
+      "Kanada markaziy banki",
+      "Angliya markaziy banki",
+      "Germaniya Bundes banki"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "AQSH da emissiya funksiyasi kimga yuklatilgan?",
+    "options": [
+      "Federal rezerv tizimi",
+      "Bank New-York Mellon",
+      "Bank of America",
+      "JP Morgan Chase"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Naqd Yevro valyutasi qachondan boshlab muomalaga kiritildi?",
+    "options": [
+      "2002",
+      "2005",
+      "2000",
+      "2001"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Yevropa Markaziy banki qachon tashkil qilindi?",
+    "options": [
+      "1998-yil 1-iyun",
+      "1992-yil 7-fevral",
+      "1998-yil 1-yanvar",
+      "2014-yil 1-yanvar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Yevropa Markaziy bankining bosh maqsadi nima?",
+    "options": [
+      "Yevro hududda narxlar barqarorligini ta'minlash va qo'llab-quvvatlash",
+      "Yevroni emissiya qilish",
+      "Yevro hududga kirgan davlatlarga kreditlar ajratish",
+      "Yevro hududga kirgan davlatlarning eksportini oshirishga ko'maklashish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Angliyada dastlabki banklar qachon va qanday ko’rinishda yuzaga kelgan?",
+    "options": [
+      "1694 yilda aktsionerlik banki sifatida tashkil bo’lgan",
+      "1689 yilda chet el kapitali ishtirokidagi bank sifatida tashkil bo’lgan",
+      "1650 yilda xususiy bank sifatida tashkil bo’lgan",
+      "1646 yilda qo’shma bank sifatida tashkil bo’lgan"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "XII asrlarda Genuyada «bancheri» deb kimlar atalgan?",
+    "options": [
+      "Pul almashtiruvchilar",
+      "Qimmatbaho qog’oz egalari",
+      "Puldor zodagonlar",
+      "Tadbirkorlar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Valyuta bloki nima?",
+    "options": [
+      "Yetakchi davlat iqtisodiy siyosati asosida xalqaro hisob-kitob va valyuta munosabatlari asosida birlashgan davlatlar guruhi",
+      "Oltinga asoslangan valyuta tizimiga ega davlatlar guruhi",
+      "Yetakchi davlatlar guruhi",
+      "USDga asoslangan pul tizimiga asoslangan davlatlar guruh"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "To‘rtinchi jahon valyuta tizimida qaysi valyutaga xalqaro rezerv valyuta degan maqom berildi?",
+    "options": [
+      "Germaniya markasi",
+      "Shveytsariya franki",
+      "Buyuk Britaniya funt sterlingi",
+      "AQSh dollari"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklarining kredit paketi bu",
+    "options": [
+      "Bir mijozga berilgan kreditlar bo‘yicha hujjatlar yig‘ma jildi",
+      "Bank tomonidan berilgan jami kreditlarning I darajali bank kapitaliga nisbati",
+      "Kreditlar bo’yicha asosiy qarz va foizlarni o’z vaqtida so‘ndirilishi",
+      "Jalb qilingan mablag‘lardan kredit va bankning boshqa operatsiyalarini amalga oshirishning iqtisodiy chegarasi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklarining daromad keltirmaydigan aktivlari keltirilgan javobni aniqlang?",
+    "options": [
+      "Nomoddiy aktivlar, asosiy vositalar",
+      "Qimmatli qog‘ozlar, davlat obligatsiyalari",
+      "Berilgan kreditlar, o‘z investitsiyalari",
+      "Xazina veksellari"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekiston Respublikasi Markaziy banki pul-kredit siyosati qancha muddatga ishlab chiqiladi.",
+    "options": [
+      "12 oyga",
+      "9 oyga",
+      "6 oyga",
+      "3 oyga ya’ni"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Markaziy bank tomonidan valyuta interventsiyasi nima maqsadida amalga oshiriladi",
+    "options": [
+      "Milliy valyuta kursining favqulotda tebranishlariga barham berish maqsadida",
+      "Milliy valyutaning barqarorligini ta’minlash maqsadida",
+      "Xorijiy valyutalarga bo’lgan talabni barqarorlashtirish maqsadida",
+      "Xorijiy valyutalar taklifini barqarorlashtirish maqsadida"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Likvidlik so’zini ma’nosi nima?",
+    "options": [
+      "Suyuq, oquvchi",
+      "Cho’ziluvchan",
+      "Qattiq",
+      "To`lovga qobillikni anglatadi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklarining akkumulyatsiya funksiyasi nima?",
+    "options": [
+      "Vaqtincha bo`sh turgan mablag`larni yig`ish va kapitalga aylantirish",
+      "Bank chek-depozit emissiyasini amalga oshirishi",
+      "Tijorat banklari tomonidan to‘plangan pul mablag‘laridan kreditlar berish",
+      "Tijorat banklari tomonidan to‘plangan pul mablag‘laridan qimmatli qog`ozlar harid qilish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat banklarining transformatsiya funksiyasi nima?",
+    "options": [
+      "Tijorat banklari tomonidan to‘plangan pul mablag‘laridan kreditlar berish va qimmatli qog‘ozlar harid qilish",
+      "Bank chek-depozit emissiyasini amalga oshirishi",
+      "Tijorat banklari ishonchli resurslarni shaklantirish uchun Markaziy bank va boshqa banklardan kreditlar olish",
+      "Tijorat banklari tomonidan bo‘sh pul mablag‘larini to‘plash maqsadida obligatsiyalar emissiya qilish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Investitsion banklar bu-…?",
+    "options": [
+      "Yirik kompaniyalar va hukumatlar uchun jahon moliya bozorlarida kapital jalb qilishni tashkil qiluvchi, shuningdek, korxonalarni sotib olish va sotishda maslahat xizmatlarini ko'rsatadigan, brokerlik xizmatlarini ko'rsatadigan, qimmatli qog'ozlar va obligatsiyalar, hosilaviy moliyaviy vositalar, valyutalar va boshqalar bilan savdo qilishda yetakchi vositachi bo'lgan moliya institut",
+      "Foizlar to'lanadigan jamg'arma depozitlari ko'rinishidagi aholining pul jamg'armalari va vaqtincha bo'sh pul mablag'larini jalb qilishga ixtisoslashgan kredit muassasasi",
+      "Aksionerlik jamiyatlarini birlashtirib, ularni boshqaruvchi bank",
+      "Eng yirik banklardan biri tomonidan qo‘shma kredit operatsiyalarini amalga oshirish va qarz oluvchining to‘lovga layoqatsizligi tufayli yuzaga kelishi mumkin bo‘lgan yo‘qotishlarni kamaytirish maqsadida vaqtincha tashkil etilgan banklar guruhi"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Foizlar to'lanadigan jamg'arma depozitlari ko'rinishidagi aholining pul jamg'armalari va vaqtincha bo'sh pul mablag'larini jalb qilishga ixtisoslashgan kredit muassasasi- bu …?",
+    "options": [
+      "Jamg`arma bank",
+      "Investitsion bank",
+      "Mikrokredit tashkiloti",
+      "Universal bank"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat bankining passiv operatsiyasi berilmagan qatorni belgilang.",
+    "options": [
+      "Markaziy bankda NOSTRO vakillik hisobraqam ochish",
+      "Xorijiy tijorat banklaridan kredit olish",
+      "Muddatli omonat qabul qilish",
+      "Aksiyalar emissiya qilish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat bankining aktiv operatsiyasi berilgan qatorni aniqlang.",
+    "options": [
+      "Markaziy bankda NOSTRO vakillik hisobraqam ochish",
+      "Xorijiy tijorat banklaridan kredit olish",
+      "Muddatli omonat qabul qilish",
+      "Aksiyalar emissiya qilish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat bankining passiv operatsiyasi berilmagan qatorni belgilang.",
+    "options": [
+      "Davlat qimmatli qog`ozlarini birlamchi bozordan xarid qilish",
+      "Xorijiy tijorat banklaridan kredit olish",
+      "Faktoring operatsiyalarini amalga oshirish",
+      "Trast operatsiyalarini amalga oshirish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat bankining aktiv operatsiyasi berilgan qatorni toping.",
+    "options": [
+      "Davlat qimmatli qog`ozlarini birlamchi bozordan xarid qilish",
+      "Xorijiy tijorat banklaridan kredit olish",
+      "Faktoring operatsiyalarini amalga oshirish",
+      "Trast operatsiyalarini amalga oshirish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat bankining passiv operatsiyasi berilmagan qatorni toping.",
+    "options": [
+      "Jismoniy shaxsga iste’mol krediti ajratish",
+      "Xorijiy korxonalardan depozit qabul qilish",
+      "Jamg`arma depozitlar qabul qilish",
+      "Obligatsiyalar emissiya qilish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat bankining aktiv operatsiyasi berilgan qatorni aniqlang.",
+    "options": [
+      "Jismoniy shaxsga moliyaviy iste’mol krediti ajratish",
+      "Xorijiy korxonalardan depozit qabul qilish",
+      "Jamg`arma depozitlar qabul qilish",
+      "Obligatsiyalar emissiya qilish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat bankining aktiv operatsiyasi berilgan qatorni aniqlang.",
+    "options": [
+      "Jismoniy shaxsga tovarli iste’mol krediti ajratish",
+      "Xorijiy korxonalardan depozit qabul qilish",
+      "Jamg`arma depozitlar qabul qilish",
+      "Obligatsiyalar emissiya qilish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat bankining passiv operatsiyasi berilmagan qatorni aniqlang.",
+    "options": [
+      "Davlat obligatsiyalarini xarid qilish",
+      "Imtiyozli aksiyalar emissiya qilish",
+      "Talab qilib olinguncha depozitlar qabul qilish",
+      "Xorijiy tijorat banklaridan kredit olish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat bankining aktiv operatsiyasi berilgan qatorni aniqlang.",
+    "options": [
+      "Davlat obligatsiyalarini xarid qilish",
+      "Imtiyozli aksiyalar emissiya qilish",
+      "Talab qilib olinguncha depozitlar qabul qilish",
+      "Xorijiy tijorat banklaridan kredit olish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat bankining passiv operatsiyasi berilgan qatorni aniqlang.",
+    "options": [
+      "Markaziy bankdan qisqa muddatli kredit olish",
+      "Xorijiy tijorat banklarida Nostro vakillik hisobraqam ochish",
+      "Kassa operatsiyalari",
+      "Ssuda operatsiyalari"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat bankining aktiv operatsiyasi berilmagan qatorni aniqlang.",
+    "options": [
+      "Markaziy bankdan qisqa muddatli kredit olish",
+      "Xorijiy tijorat banklarida Nostro vakillik hisobraqam ochish",
+      "Kassa operatsiyalari",
+      "Ssuda operatsiyalari"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Tijorat bankining qimmatli qog`ozlarga qilingan investitsiyalaridan ko`zlangan maqsad noto`g`ri berilgan javobni toping.",
+    "options": [
+      "Narxlar barqarorligini ta’minlash",
+      "Aktivlarni diversifikatsiya qilish",
+      "Foyda olish",
+      "Likvidlilikni ta’minlash"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Bank tizimining elementlari to`g`ri va to`liq keltirilgan javobni toping.",
+    "options": [
+      "1. Bank tizimining qonunchilik asoslari;",
+      "2. Nobank moliya-kredit tashkilotlari;",
+      "3. Tijorat banklari;",
+      "4. Bank infratuzilmasi;"
+    ],
+    "correct_option_id": 9
+  },
+  {
+    "question": "Nobank kredit muassasasi tomonidan o`z muassislaridan qarz mablag`larni jalb qilishda qanday cheklov mavjud?",
+    "options": [
+      "Qarz mablag`i muassis qo`shgan ulushining 100%dan oshmasligi kerak",
+      "Qarz mablag`i muassis qo`shgan ulushining 50%dan oshmasligi kerak",
+      "Qarz mablag`i muassis qo`shgan ulushining 25%dan oshmasligi kerak",
+      "Qarz mablag`i muassis qo`shgan ulushining 75%dan oshmasligi kerak"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Lombardlar uchun tijorat banklaridan qarz mablag`larni jalb qilishda qanday cheklov mavjud?",
+    "options": [
+      "Qarz mablag`i lombard tashkiloti ustav kapitalining 50%dan oshmasligi kerak",
+      "Qarz mablag`i lombard tashkiloti ustav kapitalining 100%dan oshmasligi kerak",
+      "Qarz mablag`i lombard tashkiloti ustav kapitalining 25%dan oshmasligi kerak",
+      "Qarz mablag`i lombard tashkiloti ustav kapitalining 75%dan oshmasligi kerak"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Lombard tashkiloti qaysi subyektlarga kreditlar ajratadi?",
+    "options": [
+      "Jismoniy shaxslarga",
+      "Yuridik shaxslarga",
+      "Kichik biznes subyektlariga",
+      "Jismoniy shaxslar va kichik biznes subyektlariga"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "XVF ekspertlarining tavsiyasiga ko‘ra, valyuta xalqaro rezerv valyuta maqomiga ega bo‘lishi uchun qanaqa shart-sharoitlar mavjud bo‘lishi kerak?",
+    "options": [
+      "1. Rezerv valyutaning emitenti bo‘lgan mamlakat XVFda katta zaxira pozisiyasiga ega bo‘lishi lozim.",
+      "2. Rezerv valyutaning emitenti bo‘lgan mamlakat katta oltin zaxirasiga ega bo`lishi lozim.",
+      "3. Ushbu valyutada davlatlarning rasmiy xalqaro valyuta zaxiralarining nominali aks etishi kerak.",
+      "4. Rezerv valyutaning emitenti bo‘lgan mamlakatning  inflyasiya darajasi so‘nggi 3 yil davomida ±2% bo‘lishi lozim."
+    ],
+    "correct_option_id": 7
+  },
+  {
+    "question": "“Valyutani tartibga solish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuniga binoan valyutani nazorat qiluvchi organlar qaysi javobda to‘liq va to‘g‘ri keltirilgan?",
+    "options": [
+      "1. O‘zbekiston Respublikasi Markaziy banki",
+      "2. Valyuta birjasi",
+      "3. Tashqi iqtisodiy faoliyat “Milliy banki”",
+      "4. Hisob palatasi"
+    ],
+    "correct_option_id": 8
+  },
+  {
+    "question": "Oltinni demonetizasiya qilish bu_________?",
+    "options": [
+      "oltindan davlatlar o‘rtasidagi munosabatlarda to‘lov vositasi sifatida foydalanishni ta'qiqlash",
+      "oltindan tarixiy obidalarni ta'mirlash, taqinchoqlar yasash, xotira tangalarini zarb etish maqsadlarida foydalanish",
+      "oltindan davlatlar o‘rtasidagi munosabatlarda to‘lov vositasi sifatida foydalanishni kengaytirish",
+      "oltin-deviz standartini joriy qilish"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Xalqaro valyuta munosabatlarini yuzaga kelish asoslari qaysi javobda to‘liq va to‘g‘ri keltirilgan?",
+    "options": [
+      "1. Davlatlar o‘rtasidagi eksport-import operatsiyalarining mavjudligi.",
+      "2. Mamlakat ichida inflyasiya ko‘rsatkichining yuqoriligi sababli aholining milliy valyutaga bo‘lgan ishonchining kamayishi",
+      "3. Ssuda kapitalining xalqaro miqyosdagi harakatining mavjudligi.",
+      "4. To‘g‘ridan-to‘g‘ri va portfelli investisiyalar harakatining mavjudligi."
+    ],
+    "correct_option_id": 8
+  },
+  {
+    "question": "Mijozlar banklarda qaysi turdagi hisobvaraqlarni ochishlari mumkin?",
+    "options": [
+      "Barcha javob to‘g‘ri",
+      "Talab qilib olinguncha depozit hisobvarag‘i",
+      "Muddatli depozit hisobvarag‘i",
+      "Jamg‘arma depozit hisobvarag‘i"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Naqd chet el valyutasi, chet el valyutasidagi to‘lov hujjatlari, chet el valyutasidagi qimmatli qog‘ozlar va sof quyma oltin nima deyiladi?",
+    "options": [
+      "valyuta qimmatliklari",
+      "qattiq valyuta",
+      "hosilaviy qimmatli qog‘ozlar",
+      "flout"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Kassa xizmatini ko‘rsatmaydigan tijorat banki – bu ...?",
+    "options": [
+      "raqamli bank",
+      "barcha banklar kassa xizmatini ko‘rsatadi",
+      "universal bank",
+      "ixtisoslashgan bank"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "Qanday banknotalar to‘lovga yaroqsiz hisoblanadi?",
+    "options": [
+      "o‘zining to‘la hajmini saqlab qolmagan pullar ya’ni banknotaning 55 foizdan ortiq qismi yo‘q bo‘lsa",
+      "har qanday qismida teshik yoki yirtilishlar, siyqalanishlar, dog‘lar, qalam va siyohda yozilgan yozuvlar bo‘lgan pullar",
+      "yelimlangan yoki skotchlangan pullar, agar pulning qismlari shak-shubhasiz bitta banknotga tegishli bo‘lsa",
+      "bo‘yoq moddalari to‘kilgan, tabiiy rangi o‘zgargan pullar"
+    ],
+    "correct_option_id": 0
+  },
+  {
+    "question": "O‘zbekiston Respublikasi hududida naqd pulsiz hisob-kitoblarni amalga oshirishga kimlar haqli?",
+    "options": [
+      "Tijorat banklari",
+      "Iqtisodiyot va moliya vazirligi",
+      "Hisob palatasi",
+      "Barcha javob to‘g‘ri"
+    ],
+    "correct_option_id": 0
+  }
+]
